@@ -1,0 +1,10 @@
+samples=2000
+crisis=91
+C_in=12
+C_out=3
+H=28
+W=24
+meanB60=0.8086
+meanB90=0.8497
+meanS90=0.8884
+wallSec=4.3

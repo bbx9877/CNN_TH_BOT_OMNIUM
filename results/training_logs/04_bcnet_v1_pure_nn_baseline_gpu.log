@@ -1,0 +1,24 @@
+[BCNet] device=cuda cuda=True
+[BCNet] train=126,000 val=16,000 | action counts=[42280, 11552, 12316, 10768, 11058, 9317, 9446, 9709, 9554]
+[BCNet] BCNetV1 params=22,793
+Ep 01/20 (12.9s) trLoss=1.8472 valLoss=1.6857 top1=39.24% top3=69.08% *BEST*
+Ep 02/20 ( 9.2s) trLoss=1.6991 valLoss=1.6451 top1=41.50% top3=71.46% *BEST*
+Ep 03/20 ( 9.3s) trLoss=1.6614 valLoss=1.6444 top1=39.94% top3=71.91% *BEST*
+Ep 04/20 ( 9.6s) trLoss=1.6422 valLoss=1.5878 top1=42.73% top3=72.54% *BEST*
+Ep 05/20 ( 9.5s) trLoss=1.6253 valLoss=1.5587 top1=43.18% top3=73.52% *BEST*
+Ep 06/20 ( 9.4s) trLoss=1.6135 valLoss=1.5582 top1=43.19% top3=73.17% *BEST*
+Ep 07/20 ( 9.5s) trLoss=1.6035 valLoss=1.5580 top1=43.23% top3=73.92% *BEST*
+Ep 08/20 ( 9.6s) trLoss=1.5921 valLoss=1.5476 top1=43.84% top3=74.06% *BEST*
+Ep 09/20 ( 9.5s) trLoss=1.5858 valLoss=1.5357 top1=43.92% top3=74.17% *BEST*
+Ep 10/20 ( 9.6s) trLoss=1.5765 valLoss=1.5331 top1=44.38% top3=74.42% *BEST*
+Ep 11/20 (10.1s) trLoss=1.5703 valLoss=1.5279 top1=44.62% top3=74.69% *BEST*
+Ep 12/20 ( 9.6s) trLoss=1.5631 valLoss=1.5293 top1=43.86% top3=74.44%
+Ep 13/20 ( 9.6s) trLoss=1.5564 valLoss=1.5102 top1=45.17% top3=75.11% *BEST*
+Ep 14/20 ( 9.7s) trLoss=1.5517 valLoss=1.5107 top1=44.91% top3=74.70%
+Ep 15/20 ( 9.6s) trLoss=1.5475 valLoss=1.5086 top1=45.02% top3=74.94% *BEST*
+Ep 16/20 ( 9.7s) trLoss=1.5420 valLoss=1.5049 top1=45.27% top3=75.26% *BEST*
+Ep 17/20 ( 9.6s) trLoss=1.5390 valLoss=1.5233 top1=44.27% top3=74.67%
+Ep 18/20 ( 9.6s) trLoss=1.5351 valLoss=1.5054 top1=45.04% top3=74.86%
+Ep 19/20 ( 9.7s) trLoss=1.5335 valLoss=1.5066 top1=44.90% top3=74.93%
+Ep 20/20 ( 9.7s) trLoss=1.5308 valLoss=1.5047 top1=44.96% top3=75.07% *BEST*
+[BCNet] DONE in 195.7s | bestValLoss=1.5047 | exported=models\bcnet_v1.bin (86.1 KB)

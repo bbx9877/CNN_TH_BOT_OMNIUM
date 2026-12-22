@@ -1,0 +1,17 @@
+# Curated excerpt of demo_phaseB_60fps_lnnnn_1219_223053.log (full raw log: 273531 bytes, kept out of git)
+# Lines kept: config banner, stage starts, final DONE/C2STAT/PLANNERV3/VALNET/REACHGRID stats.
+VALNET_LOADED path=models\valnet_v2_basin.bin stride=2 w=1.00
+REACHGRID_ON stride=2 w=0.50 pad=1.50 wall=-1.00 alt=-1.00
+KEEPACTIVE addr=0x00575C28 (g_GameWindow.isAppActive; the game keeps simulating while the window is unfocused, without us stealing focus)
+SPELL f=0 fs=66 stage=1 idx=0 active=0 sec=0 frames=0 hp=0/0 p=192.0,384.0
+SPELL f=20146 fs=0 stage=2 idx=0 active=0 sec=0 frames=0 hp=0/0 p=192.0,384.0
+SPELL f=43374 fs=0 stage=3 idx=0 active=0 sec=0 frames=0 hp=0/0 p=192.0,384.0
+SPELL f=72082 fs=0 stage=4 idx=0 active=0 sec=0 frames=0 hp=0/0 p=192.0,384.0
+SPELL f=113606 fs=0 stage=5 idx=0 active=0 sec=0 frames=0 hp=0/0 p=192.0,384.0
+SPELL f=151053 fs=0 stage=6 idx=0 active=0 sec=0 frames=0 hp=0/0 p=192.0,384.0
+CLEARED_STOP f=200579 fs=0 stage=6 lives=5
+DONE diff=3 stage=6 retries=0 deaths=0 lives=5 bombs=3 bombsUsed=0 maxPower=128.0 endPower=128.0 score=30685486 graze=4432 avgBullets=308.6 focus=0.0% moving=66.1% collect=3.1% dialogue=10.4% [gameplay 173156f moving=74.2% focus=0.0%] minGap=0.05 meanGap=50.17 closeCall=14948 gapFrames=182857 borderFrames=696 bombSuppressed=0 invSafeFrames=2393 bombSuppInv=0 invMaxSeen=239 lexPreOnline=1 lexPad=0 lexCurve=1 lexLaser2=1 nLzRaw=0 lzBoxes=2009007 lzPrepCalls=200579 giWrites=0 push=200580 zOffPush=200580 zeroPush=44701 mbMismatch=0 polyUsed=0 polyDead=0 polyAliveMean=0.0 polyMinMean=0.00 planCalls=0 planDead=0 planAliveMean=0.0 planMinAlive=-1 speedSwitched=0 speedCntCur=0 speedCntAlt=0 planFiltered=0 planNoRoute=0 planStayOnly=0 planBestUnsafe=0 planForcedMove=0 planTierDemoted=0 planInertTier=0 polyFiltered=0 sel17Diff=0 sel17Hold=0 sel17SpeedSw=0 sel17Tie=0 focusOverrides=0 avgMs=1.60 readMs=0.87 decMs=1.28 missedGameFrames=4 fpsTarget=0 pacedSlots=0 paceTimeout=0 paceResumeMs=0 paceSysMs=0 paceLateMs=0 paceClamp=0 keepActiveFixes=0 keepActiveWrites=200580 pacedFps=0 decPerFrame=1.000 enemyMs=0.860 laserMs=0.016 ringMs=0.017 speedOvMs=1.144 stateMs=0.024 tickMs=0.000 scoreMs=0.001 lexMs=1.143 lexCalls=0 lexBeamCalls=0 lexBeamDec=0 lexFocusSw=0 workMs=2.143 loopMs=16.668 decisions=200579 gameFps=60 wallSec=3343.5 repFrames=0 repChanges=0 repMissed=0 repSeedWrites=0 repMenuPress=0 skipOn=1 skipHold=27423
+C2STAT builds=200579 bulMax=997 checked=16654269 meanErr=0.000 maxErr=4.251 linMeanErr=0.045 linMaxErr=4.293 over2px=1197 tailSkip=0 mult=0.98104
+PLANNERV3 calls=186290 H=26 W=10 commit=3 seg=4 probe=6 focusChoices=0 icsDemotions=42 shiftWins=131142 fastHits=63741 rescueWins=6 grazeOpps=39100 itemScoops=3303 bullets=134.1/332.2 dynLz=43161 maxLzAv=0.0522 trailNodes=82510 maxTrail=24 msPerCall=0.626
+VALNET calls=93126 stride=2 w=1.00 wall=1.10 alt=0.60 msPerCall=1.010 path=models\valnet_v2_basin.bin
+REACHGRID builds=93126 queries=1411952 cacheHit=55.2% deadQ=4189 stride=2 w=0.50 pad=1.50 wall=-1.00 alt=-1.00 buildMs=0.199 qMissMs=0.0034 qPerBuildMs=0.023

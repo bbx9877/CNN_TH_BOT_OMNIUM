@@ -1,0 +1,10 @@
+samples=140000
+crisis=2286
+C_in=12
+C_out=3
+H=28
+W=24
+meanS_now=0.7671
+meanS_fut=0.7669
+meanA_fut=0.5764
+wallSec=112.7

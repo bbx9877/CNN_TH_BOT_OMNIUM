@@ -1,0 +1,13 @@
+# Curated excerpt of ext86_60fps_lnn_1216_195258.log (full raw log: 180873 bytes, kept out of git)
+# Lines kept: config banner, stage starts, final DONE/C2STAT/PLANNERV3/VALNET/REACHGRID stats.
+KEEPACTIVE addr=0x00575C28 (g_GameWindow.isAppActive; the game keeps simulating while the window is unfocused, without us stealing focus)
+SPELL f=0 fs=59 stage=1 idx=0 active=0 sec=0 frames=0 hp=0/0 p=192.0,384.0
+SPELL f=12798 fs=0 stage=2 idx=0 active=0 sec=22 frames=0 hp=0/0 p=192.0,384.0
+SPELL f=28845 fs=0 stage=3 idx=0 active=0 sec=15 frames=0 hp=0/0 p=192.0,384.0
+SPELL f=50057 fs=0 stage=4 idx=0 active=0 sec=14 frames=0 hp=0/0 p=192.0,384.0
+SPELL f=76988 fs=0 stage=5 idx=0 active=0 sec=31 frames=0 hp=0/0 p=192.0,384.0
+SPELL f=98849 fs=0 stage=6 idx=0 active=0 sec=39 frames=0 hp=0/0 p=192.0,384.0
+CLEARED_STOP f=129891 fs=0 stage=6 lives=8
+DONE diff=3 stage=6 retries=0 deaths=0 lives=8 bombs=4 bombsUsed=0 maxPower=128.0 endPower=128.0 score=86265861 graze=3032 avgBullets=280.1 focus=59.9% moving=69.7% collect=20.7% dialogue=9.1% [gameplay 108999f moving=76.7% focus=62.4%] minGap=0.11 meanGap=59.52 closeCall=12647 gapFrames=119787 borderFrames=12240 bombSuppressed=0 invSafeFrames=14718 bombSuppInv=0 invMaxSeen=239 lexPreOnline=1 lexPad=0 lexCurve=1 lexLaser2=1 nLzRaw=0 lzBoxes=1385197 lzPrepCalls=129891 giWrites=0 push=129892 zOffPush=1972 zeroPush=1 mbMismatch=0 polyUsed=0 polyDead=0 polyAliveMean=0.0 polyMinMean=0.00 planCalls=0 planDead=0 planAliveMean=0.0 planMinAlive=-1 speedSwitched=0 speedCntCur=0 speedCntAlt=0 planFiltered=0 planNoRoute=0 planStayOnly=0 planBestUnsafe=0 planForcedMove=0 planTierDemoted=0 planInertTier=0 polyFiltered=0 sel17Diff=0 sel17Hold=0 sel17SpeedSw=0 sel17Tie=0 focusOverrides=0 avgMs=0.99 readMs=0.72 decMs=0.84 missedGameFrames=0 fpsTarget=0 pacedSlots=0 paceTimeout=0 paceResumeMs=0 paceSysMs=0 paceLateMs=0 paceClamp=0 keepActiveFixes=0 keepActiveWrites=129892 pacedFps=0 decPerFrame=1.000 enemyMs=0.706 laserMs=0.015 ringMs=0.014 speedOvMs=0.729 stateMs=0.021 tickMs=0.000 scoreMs=0.001 lexMs=0.728 lexCalls=0 lexBeamCalls=0 lexBeamDec=0 lexFocusSw=46888 workMs=1.561 loopMs=16.663 decisions=129891 gameFps=60 wallSec=2164.5 repFrames=0 repChanges=0 repMissed=0 repSeedWrites=0 repMenuPress=0 skipOn=1 skipHold=20892
+C2STAT builds=129891 bulMax=995 checked=10899986 meanErr=0.000 maxErr=7.102 linMeanErr=0.054 linMaxErr=7.415 over2px=631 tailSkip=0 mult=0.98120
+PLANNERV3 calls=122941 H=26 W=10 commit=3 seg=4 probe=6 focusChoices=77855 icsDemotions=41 shiftWins=95966 fastHits=28971 rescueWins=8 grazeOpps=22319 itemScoops=13265 bullets=115.4/295.9 dynLz=21873 maxLzAv=0.0489 trailNodes=38153 maxTrail=24 msPerCall=0.769

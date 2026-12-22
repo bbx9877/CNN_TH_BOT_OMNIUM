@@ -1,0 +1,9 @@
+# IMPORTANT (Windows): install the CUDA build of PyTorch FIRST, otherwise pip gives you CPU-only torch:
+#   pip install torch --index-url https://download.pytorch.org/whl/cu126
+# then: pip install -r src/training/requirements.txt
+# Verify: python -c "import torch; print(torch.cuda.is_available())"   -> must print True
+# Original environment: Python 3.11, torch 2.9.1+cu126, RTX 3050 Laptop 4GB. See docs/05-gpu-training-guide.md
+torch>=2.1.0
+numpy>=1.24.0
+scikit-learn>=1.3.0
+matplotlib>=3.7.0

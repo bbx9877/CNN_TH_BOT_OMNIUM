@@ -1,0 +1,14 @@
+Bot_Items.cs(1037,16): warning CS0414: �ֶΡ�Bot.bulletReadSlots�Ѹ�ֵ�ֵ�δʹ�ù�
+Bot_Items.cs(1038,16): warning CS0414: �ֶΡ�Bot.passesSinceRescan�Ѹ�ֵ�ֵ�δʹ�ù�
+Bot_Items.cs(1043,17): warning CS0414: �ֶΡ�Bot.tInputTicks�Ѹ�ֵ�ֵ�δʹ�ù�
+Bot_Items.cs(1043,34): warning CS0414: �ֶΡ�Bot.inputN�Ѹ�ֵ�ֵ�δʹ�ù�
+Bot_Items.cs(1319,16): warning CS0414: �ֶΡ�Bot.itemHigh�Ѹ�ֵ�ֵ�δʹ�ù�
+Bot_Items.cs(1320,16): warning CS0414: �ֶΡ�Bot.itemPasses�Ѹ�ֵ�ֵ�δʹ�ù�
+[ValNet] device=cuda cuda=True
+[ValNet] train=12,000 samples (8,064,000 spatial targets), val=12,000 samples
+[ValNet] MobileUNetV1 params=15,859
+Ep 01/3 ( 9.3s) lr=0.00191 trLoss=1.8663 valLoss=1.5344 AUC_trap=0.9093 (trapRate=4.0%) MAE_S=0.2019 MAE_A=0.1603 *BEST*
+Ep 02/3 ( 2.3s) lr=0.00072 trLoss=1.4337 valLoss=1.3489 AUC_trap=0.9438 (trapRate=4.0%) MAE_S=0.1422 MAE_A=0.1156 *BEST*
+Ep 03/3 ( 2.4s) lr=0.00013 trLoss=1.3429 valLoss=1.3101 AUC_trap=0.9496 (trapRate=4.0%) MAE_S=0.1357 MAE_A=0.1093 *BEST*
+[ValNet] DONE in 17.0s | bestValLoss=1.3101 | exported=models\smoke_test.bin (58.5 KB)
+VALNETTEST PASS n=4 maxAbsDiff=2.980E-007 msPerCall=0.810 dims=(16,32,48,24,16)

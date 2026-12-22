@@ -1,0 +1,29 @@
+[ValNet] device=cuda cuda=True
+[ValNet] train=140,000 samples (94,080,000 spatial targets), val=16,000 samples
+[ValNet] MobileUNetV1 params=15,859
+Ep 01/24 (15.2s) lr=0.00249 trLoss=1.4882 valLoss=1.3002 AUC_trap=0.9725 (trapRate=15.0%) MAE_S=0.1467 MAE_A=0.1042 *BEST*
+Ep 02/24 (11.1s) lr=0.00246 trLoss=1.2813 valLoss=1.2637 AUC_trap=0.9770 (trapRate=15.0%) MAE_S=0.1419 MAE_A=0.1024 *BEST*
+Ep 03/24 (11.2s) lr=0.00241 trLoss=1.2473 valLoss=1.2258 AUC_trap=0.9805 (trapRate=15.0%) MAE_S=0.1319 MAE_A=0.0932 *BEST*
+Ep 04/24 (11.4s) lr=0.00234 trLoss=1.2283 valLoss=1.2398 AUC_trap=0.9809 (trapRate=15.0%) MAE_S=0.1281 MAE_A=0.0932
+Ep 05/24 (11.3s) lr=0.00225 trLoss=1.2165 valLoss=1.2090 AUC_trap=0.9825 (trapRate=15.0%) MAE_S=0.1223 MAE_A=0.0891 *BEST*
+Ep 06/24 (11.3s) lr=0.00215 trLoss=1.2088 valLoss=1.2043 AUC_trap=0.9831 (trapRate=15.0%) MAE_S=0.1270 MAE_A=0.0908 *BEST*
+Ep 07/24 (11.3s) lr=0.00204 trLoss=1.2023 valLoss=1.1912 AUC_trap=0.9842 (trapRate=15.0%) MAE_S=0.1244 MAE_A=0.0881 *BEST*
+Ep 08/24 (11.3s) lr=0.00191 trLoss=1.1983 valLoss=1.1880 AUC_trap=0.9848 (trapRate=15.0%) MAE_S=0.1249 MAE_A=0.0874 *BEST*
+Ep 09/24 (11.4s) lr=0.00177 trLoss=1.1951 valLoss=1.1903 AUC_trap=0.9840 (trapRate=15.0%) MAE_S=0.1258 MAE_A=0.0886
+Ep 10/24 (11.3s) lr=0.00162 trLoss=1.1920 valLoss=1.1821 AUC_trap=0.9853 (trapRate=15.0%) MAE_S=0.1277 MAE_A=0.0887 *BEST*
+Ep 11/24 (11.3s) lr=0.00147 trLoss=1.1895 valLoss=1.1799 AUC_trap=0.9854 (trapRate=15.0%) MAE_S=0.1222 MAE_A=0.0856 *BEST*
+Ep 12/24 (11.3s) lr=0.00131 trLoss=1.1873 valLoss=1.1758 AUC_trap=0.9854 (trapRate=15.0%) MAE_S=0.1232 MAE_A=0.0860 *BEST*
+Ep 13/24 (11.3s) lr=0.00116 trLoss=1.1855 valLoss=1.1753 AUC_trap=0.9856 (trapRate=15.0%) MAE_S=0.1216 MAE_A=0.0854 *BEST*
+Ep 14/24 (11.3s) lr=0.00101 trLoss=1.1840 valLoss=1.1752 AUC_trap=0.9856 (trapRate=15.0%) MAE_S=0.1205 MAE_A=0.0854 *BEST*
+Ep 15/24 (11.4s) lr=0.00086 trLoss=1.1828 valLoss=1.1742 AUC_trap=0.9856 (trapRate=15.0%) MAE_S=0.1230 MAE_A=0.0850 *BEST*
+Ep 16/24 (11.4s) lr=0.00072 trLoss=1.1811 valLoss=1.1681 AUC_trap=0.9861 (trapRate=15.0%) MAE_S=0.1227 MAE_A=0.0852 *BEST*
+Ep 17/24 (11.4s) lr=0.00059 trLoss=1.1800 valLoss=1.1683 AUC_trap=0.9861 (trapRate=15.0%) MAE_S=0.1221 MAE_A=0.0843
+Ep 18/24 (11.4s) lr=0.00047 trLoss=1.1789 valLoss=1.1672 AUC_trap=0.9860 (trapRate=15.0%) MAE_S=0.1216 MAE_A=0.0841 *BEST*
+Ep 19/24 (11.4s) lr=0.00037 trLoss=1.1781 valLoss=1.1656 AUC_trap=0.9862 (trapRate=15.0%) MAE_S=0.1217 MAE_A=0.0840 *BEST*
+Ep 20/24 (11.4s) lr=0.00028 trLoss=1.1776 valLoss=1.1649 AUC_trap=0.9863 (trapRate=15.0%) MAE_S=0.1211 MAE_A=0.0839 *BEST*
+Ep 21/24 (11.4s) lr=0.00022 trLoss=1.1768 valLoss=1.1647 AUC_trap=0.9863 (trapRate=15.0%) MAE_S=0.1219 MAE_A=0.0840 *BEST*
+Ep 22/24 (11.4s) lr=0.00017 trLoss=1.1764 valLoss=1.1644 AUC_trap=0.9863 (trapRate=15.0%) MAE_S=0.1215 MAE_A=0.0839 *BEST*
+Ep 23/24 (11.4s) lr=0.00014 trLoss=1.1760 valLoss=1.1637 AUC_trap=0.9864 (trapRate=15.0%) MAE_S=0.1209 MAE_A=0.0834 *BEST*
+Ep 24/24 (11.4s) lr=0.00013 trLoss=1.1759 valLoss=1.1637 AUC_trap=0.9864 (trapRate=15.0%) MAE_S=0.1220 MAE_A=0.0843 *BEST*
+[ValNet] DONE in 277.4s | bestValLoss=1.1637 | exported=models\valnet_v1.bin (58.5 KB)
+VALNETTEST PASS n=4 maxAbsDiff=4.411E-006 msPerCall=0.968 dims=(16,32,48,24,16)

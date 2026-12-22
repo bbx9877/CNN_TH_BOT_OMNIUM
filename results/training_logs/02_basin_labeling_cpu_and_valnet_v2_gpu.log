@@ -1,0 +1,66 @@
+=== LABELING VAL BASIN (4 SEEDS) ===
+  [1/4] rec88_smoke_s40001.trec seed=40001 sel=4000 (crisis=0) meanB60=0.756 B90=0.768 S90=0.739 in 5.1s
+  [2/4] rec88_smoke_s40002.trec seed=40002 sel=4000 (crisis=0) meanB60=0.757 B90=0.769 S90=0.740 in 5.4s
+  [3/4] rec88_smoke_s40003.trec seed=40003 sel=4000 (crisis=91) meanB60=0.755 B90=0.766 S90=0.738 in 5.6s
+  [4/4] rec88_smoke_s40004.trec seed=40004 sel=4000 (crisis=91) meanB60=0.755 B90=0.767 S90=0.738 in 6.0s
+BASIN_LABEL_DONE totalSamples=16000 crisis=182 meanB60=0.756 B90=0.768 S90=0.739 wall=22.1s
+=== LABELING TRAIN BASIN (28 SEEDS) ===
+  [1/28] rec88_trA_s40005.trec seed=40005 sel=4500 (crisis=0) meanB60=0.756 B90=0.768 S90=0.739 in 5.8s
+  [2/28] rec88_trA_s40006.trec seed=40006 sel=4500 (crisis=182) meanB60=0.753 B90=0.766 S90=0.737 in 6.0s
+  [3/28] rec88_trA_s40007.trec seed=40007 sel=4500 (crisis=182) meanB60=0.753 B90=0.766 S90=0.736 in 5.8s
+  [4/28] rec88_trA_s40008.trec seed=40008 sel=4500 (crisis=182) meanB60=0.748 B90=0.760 S90=0.730 in 6.5s
+  [5/28] rec88_trA_s40009.trec seed=40009 sel=4500 (crisis=555) meanB60=0.737 B90=0.747 S90=0.718 in 6.4s
+  [6/28] rec88_trA_s40010.trec seed=40010 sel=4500 (crisis=182) meanB60=0.746 B90=0.758 S90=0.729 in 5.8s
+  [7/28] rec88_trA_s40011.trec seed=40011 sel=4500 (crisis=0) meanB60=0.756 B90=0.769 S90=0.739 in 5.9s
+  [8/28] rec88_trA_s40012.trec seed=40012 sel=4500 (crisis=0) meanB60=0.757 B90=0.768 S90=0.740 in 5.9s
+  [9/28] rec88_trA_s40013.trec seed=40013 sel=4500 (crisis=273) meanB60=0.747 B90=0.760 S90=0.730 in 5.9s
+  [10/28] rec88_trA_s40014.trec seed=40014 sel=4500 (crisis=91) meanB60=0.755 B90=0.767 S90=0.738 in 5.8s
+  [11/28] rec88_trA_s40015.trec seed=40015 sel=4500 (crisis=91) meanB60=0.755 B90=0.767 S90=0.738 in 5.9s
+  [12/28] rec88_trA_s40016.trec seed=40016 sel=4500 (crisis=0) meanB60=0.757 B90=0.769 S90=0.740 in 6.1s
+  [13/28] rec88_trA_s40017.trec seed=40017 sel=4500 (crisis=0) meanB60=0.756 B90=0.768 S90=0.739 in 5.8s
+  [14/28] rec88_trA_s40018.trec seed=40018 sel=4500 (crisis=91) meanB60=0.757 B90=0.769 S90=0.740 in 5.9s
+  [15/28] rec88_trA_s40019.trec seed=40019 sel=4500 (crisis=0) meanB60=0.756 B90=0.768 S90=0.739 in 5.9s
+  [16/28] rec88_trA_s40020.trec seed=40020 sel=4500 (crisis=91) meanB60=0.756 B90=0.769 S90=0.740 in 5.9s
+  [17/28] rec88_trA_s40021.trec seed=40021 sel=4500 (crisis=91) meanB60=0.757 B90=0.770 S90=0.741 in 5.9s
+  [18/28] rec88_trA_s40022.trec seed=40022 sel=4500 (crisis=91) meanB60=0.755 B90=0.767 S90=0.738 in 5.9s
+  [19/28] rec88_trA_s40023.trec seed=40023 sel=4500 (crisis=0) meanB60=0.756 B90=0.768 S90=0.739 in 5.8s
+  [20/28] rec88_trA_s40024.trec seed=40024 sel=4500 (crisis=91) meanB60=0.755 B90=0.767 S90=0.739 in 5.9s
+  [21/28] rec88_trA_s40025.trec seed=40025 sel=4500 (crisis=91) meanB60=0.755 B90=0.767 S90=0.738 in 6.0s
+  [22/28] rec88_trA_s40026.trec seed=40026 sel=4500 (crisis=91) meanB60=0.755 B90=0.766 S90=0.737 in 6.0s
+  [23/28] rec88_trA_s40027.trec seed=40027 sel=4500 (crisis=0) meanB60=0.757 B90=0.769 S90=0.740 in 6.1s
+  [24/28] rec88_trA_s40028.trec seed=40028 sel=4500 (crisis=91) meanB60=0.754 B90=0.766 S90=0.737 in 6.0s
+  [25/28] rec88_trNB_s40029.trec seed=40029 sel=4500 (crisis=0) meanB60=0.757 B90=0.769 S90=0.740 in 5.9s
+  [26/28] rec88_trNB_s40030.trec seed=40030 sel=4500 (crisis=100) meanB60=0.755 B90=0.767 S90=0.738 in 6.0s
+  [27/28] rec88_trNB_s40031.trec seed=40031 sel=4500 (crisis=0) meanB60=0.756 B90=0.768 S90=0.739 in 6.1s
+  [28/28] rec88_trNB_s40032.trec seed=40032 sel=4500 (crisis=0) meanB60=0.755 B90=0.767 S90=0.738 in 6.3s
+BASIN_LABEL_DONE totalSamples=126000 crisis=2566 meanB60=0.754 B90=0.766 S90=0.737 wall=167.1s
+=== TRAINING VALNET V2 (BASIN-NET) ON RTX 3050 ===
+[ValNet] device=cuda cuda=True
+[ValNet] train=126,000 samples (84,672,000 spatial targets), val=16,000 samples
+[ValNet] MobileUNetV1 params=15,859
+Ep 01/24 (14.8s) lr=0.00249 trLoss=2.0249 valLoss=1.7530 AUC_trap=0.9102 (trapRate=14.0%) MAE_S=0.1203 MAE_A=0.1161 *BEST*
+Ep 02/24 (10.8s) lr=0.00246 trLoss=1.7238 valLoss=1.6870 AUC_trap=0.9134 (trapRate=14.0%) MAE_S=0.1145 MAE_A=0.1103 *BEST*
+Ep 03/24 (11.3s) lr=0.00241 trLoss=1.6686 valLoss=1.6533 AUC_trap=0.9213 (trapRate=14.0%) MAE_S=0.1153 MAE_A=0.1105 *BEST*
+Ep 04/24 (10.6s) lr=0.00234 trLoss=1.6396 valLoss=1.6245 AUC_trap=0.9216 (trapRate=14.0%) MAE_S=0.1076 MAE_A=0.1043 *BEST*
+Ep 05/24 (10.4s) lr=0.00225 trLoss=1.6236 valLoss=1.6164 AUC_trap=0.9239 (trapRate=14.0%) MAE_S=0.1179 MAE_A=0.1135 *BEST*
+Ep 06/24 (10.4s) lr=0.00215 trLoss=1.6095 valLoss=1.5910 AUC_trap=0.9246 (trapRate=14.0%) MAE_S=0.1087 MAE_A=0.1044 *BEST*
+Ep 07/24 (10.4s) lr=0.00204 trLoss=1.6001 valLoss=1.5815 AUC_trap=0.9266 (trapRate=14.0%) MAE_S=0.1117 MAE_A=0.1072 *BEST*
+Ep 08/24 (10.5s) lr=0.00191 trLoss=1.5909 valLoss=1.5689 AUC_trap=0.9270 (trapRate=14.0%) MAE_S=0.1082 MAE_A=0.1037 *BEST*
+Ep 09/24 (10.5s) lr=0.00177 trLoss=1.5826 valLoss=1.5673 AUC_trap=0.9270 (trapRate=14.0%) MAE_S=0.1099 MAE_A=0.1054 *BEST*
+Ep 10/24 (10.5s) lr=0.00162 trLoss=1.5757 valLoss=1.5552 AUC_trap=0.9286 (trapRate=14.0%) MAE_S=0.1070 MAE_A=0.1024 *BEST*
+Ep 11/24 (10.5s) lr=0.00147 trLoss=1.5699 valLoss=1.5624 AUC_trap=0.9297 (trapRate=14.0%) MAE_S=0.1101 MAE_A=0.1054
+Ep 12/24 (10.5s) lr=0.00131 trLoss=1.5653 valLoss=1.5468 AUC_trap=0.9284 (trapRate=14.0%) MAE_S=0.1056 MAE_A=0.1012 *BEST*
+Ep 13/24 (10.6s) lr=0.00116 trLoss=1.5602 valLoss=1.5446 AUC_trap=0.9291 (trapRate=14.0%) MAE_S=0.1065 MAE_A=0.1020 *BEST*
+Ep 14/24 (10.6s) lr=0.00101 trLoss=1.5563 valLoss=1.5382 AUC_trap=0.9299 (trapRate=14.0%) MAE_S=0.1048 MAE_A=0.1004 *BEST*
+Ep 15/24 (10.6s) lr=0.00086 trLoss=1.5531 valLoss=1.5306 AUC_trap=0.9303 (trapRate=14.0%) MAE_S=0.1034 MAE_A=0.0986 *BEST*
+Ep 16/24 (10.6s) lr=0.00072 trLoss=1.5503 valLoss=1.5307 AUC_trap=0.9300 (trapRate=14.0%) MAE_S=0.1036 MAE_A=0.0993
+Ep 17/24 (10.7s) lr=0.00059 trLoss=1.5466 valLoss=1.5297 AUC_trap=0.9295 (trapRate=14.0%) MAE_S=0.1044 MAE_A=0.1001 *BEST*
+Ep 18/24 (10.7s) lr=0.00047 trLoss=1.5448 valLoss=1.5257 AUC_trap=0.9302 (trapRate=14.0%) MAE_S=0.1031 MAE_A=0.0988 *BEST*
+Ep 19/24 (10.7s) lr=0.00037 trLoss=1.5425 valLoss=1.5212 AUC_trap=0.9304 (trapRate=14.0%) MAE_S=0.1032 MAE_A=0.0987 *BEST*
+Ep 20/24 (10.7s) lr=0.00028 trLoss=1.5401 valLoss=1.5219 AUC_trap=0.9311 (trapRate=14.0%) MAE_S=0.1046 MAE_A=0.1001
+Ep 21/24 (10.7s) lr=0.00022 trLoss=1.5389 valLoss=1.5197 AUC_trap=0.9307 (trapRate=14.0%) MAE_S=0.1024 MAE_A=0.0980 *BEST*
+Ep 22/24 (10.7s) lr=0.00017 trLoss=1.5370 valLoss=1.5215 AUC_trap=0.9310 (trapRate=14.0%) MAE_S=0.1049 MAE_A=0.1006
+Ep 23/24 (10.7s) lr=0.00014 trLoss=1.5372 valLoss=1.5173 AUC_trap=0.9306 (trapRate=14.0%) MAE_S=0.1019 MAE_A=0.0976 *BEST*
+Ep 24/24 (10.8s) lr=0.00013 trLoss=1.5364 valLoss=1.5172 AUC_trap=0.9308 (trapRate=14.0%) MAE_S=0.1026 MAE_A=0.0982 *BEST*
+[ValNet] DONE in 260.8s | bestValLoss=1.5172 | exported=models\valnet_v2_basin.bin (58.5 KB)
+VALNETTEST PASS n=4 maxAbsDiff=2.414E-006 msPerCall=1.006 dims=(16,32,48,24,16)
